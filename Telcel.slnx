@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Telcel.Business/Telcel.Business.csproj" />
+  <Project Path="Telcel.Common/Telcel.Common.csproj" />
+  <Project Path="Telcel.Data/Telcel.Data.csproj" />
+  <Project Path="Telcel.Domain/Telcel.Domain.csproj" />
+  <Project Path="Telcel.UI/Telcel.UI.csproj" />
+</Solution>

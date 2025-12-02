@@ -1,0 +1,12 @@
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\bin\Debug\net10.0\Telcel.Domain.deps.json
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\bin\Debug\net10.0\Telcel.Domain.dll
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\bin\Debug\net10.0\Telcel.Domain.pdb
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\Telcel.Domain.csproj.AssemblyReference.cache
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\Telcel.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\Telcel.Domain.AssemblyInfoInputs.cache
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\Telcel.Domain.AssemblyInfo.cs
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\Telcel.Domain.csproj.CoreCompileInputs.cache
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\Telcel.Domain.dll
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\refint\Telcel.Domain.dll
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\Telcel.Domain.pdb
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Domain\obj\Debug\net10.0\ref\Telcel.Domain.dll

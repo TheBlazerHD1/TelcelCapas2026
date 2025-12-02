@@ -1,0 +1,32 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+
+    <!-- MODO CLARO -->
+
+    <!-- Colores principales Telcel -->
+    <SolidColorBrush x:Key="TelcelAzul">#004B93</SolidColorBrush>
+    <SolidColorBrush x:Key="TelcelAzulClaro">#0066CC</SolidColorBrush>
+    <SolidColorBrush x:Key="TelcelAzulOscuro">#003366</SolidColorBrush>
+    <SolidColorBrush x:Key="TelcelVerde">#4CAF50</SolidColorBrush>
+    <SolidColorBrush x:Key="TelcelRojo">#F44336</SolidColorBrush>
+
+    <!-- Colores de fondo -->
+    <SolidColorBrush x:Key="BackgroundColor">#F5F5F5</SolidColorBrush>
+    <SolidColorBrush x:Key="SidebarColor">#FFFFFF</SolidColorBrush>
+    <SolidColorBrush x:Key="CardBackgroundColor">#FAFAFA</SolidColorBrush>
+    <SolidColorBrush x:Key="GreenCardBackground">#F0FFF4</SolidColorBrush>
+
+    <!-- Colores de texto -->
+    <SolidColorBrush x:Key="TextColor">#333333</SolidColorBrush>
+    <SolidColorBrush x:Key="TextColorSecondary">#666666</SolidColorBrush>
+
+    <!-- Colores de bordes -->
+    <SolidColorBrush x:Key="BorderColor">#E0E0E0</SolidColorBrush>
+
+    <!-- Colores de alertas -->
+    <SolidColorBrush x:Key="WarningColor">#FF9800</SolidColorBrush>
+    <SolidColorBrush x:Key="StockActualColor">#FF6B35</SolidColorBrush>
+
+
+</ResourceDictionary>

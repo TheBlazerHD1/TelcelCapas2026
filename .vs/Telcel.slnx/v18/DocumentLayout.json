@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joser\\Desktop\\Proyecto\\Telcel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3B5FB34-C537-9B4E-F86C-4D13EBA6C1A2}|Telcel.UI\\Telcel.UI.csproj|c:\\users\\joser\\desktop\\proyecto\\telcel\\telcel.ui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3B5FB34-C537-9B4E-F86C-4D13EBA6C1A2}|Telcel.UI\\Telcel.UI.csproj|solutionrelative:telcel.ui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D077BE5-2DE7-BAC0-3182-A235230ADCFB}|Telcel.Business\\Telcel.Business.csproj|c:\\users\\joser\\desktop\\proyecto\\telcel\\telcel.business\\services\\autenticacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D077BE5-2DE7-BAC0-3182-A235230ADCFB}|Telcel.Business\\Telcel.Business.csproj|solutionrelative:telcel.business\\services\\autenticacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3B5FB34-C537-9B4E-F86C-4D13EBA6C1A2}|Telcel.UI\\Telcel.UI.csproj|c:\\users\\joser\\desktop\\proyecto\\telcel\\telcel.ui\\views\\login\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F3B5FB34-C537-9B4E-F86C-4D13EBA6C1A2}|Telcel.UI\\Telcel.UI.csproj|solutionrelative:telcel.ui\\views\\login\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AutenticacionService.cs",
+              "DocumentMoniker": "C:\\Users\\joser\\Desktop\\Proyecto\\Telcel\\Telcel.Business\\Services\\AutenticacionService.cs",
+              "RelativeDocumentMoniker": "Telcel.Business\\Services\\AutenticacionService.cs",
+              "ToolTip": "C:\\Users\\joser\\Desktop\\Proyecto\\Telcel\\Telcel.Business\\Services\\AutenticacionService.cs",
+              "RelativeToolTip": "Telcel.Business\\Services\\AutenticacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T01:09:21.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\joser\\Desktop\\Proyecto\\Telcel\\Telcel.UI\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Telcel.UI\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\joser\\Desktop\\Proyecto\\Telcel\\Telcel.UI\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Telcel.UI\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T00:50:20.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\joser\\Desktop\\Proyecto\\Telcel\\Telcel.UI\\Views\\Login\\Login.xaml",
+              "RelativeDocumentMoniker": "Telcel.UI\\Views\\Login\\Login.xaml",
+              "ToolTip": "C:\\Users\\joser\\Desktop\\Proyecto\\Telcel\\Telcel.UI\\Views\\Login\\Login.xaml",
+              "RelativeToolTip": "Telcel.UI\\Views\\Login\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T00:49:34.548Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

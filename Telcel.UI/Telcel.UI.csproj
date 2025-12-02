@@ -1,0 +1,75 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\Icons\Logo_WeroCell.ico" />
+    <None Remove="Resources\Images\bandeja-de-salida.png" />
+    <None Remove="Resources\Images\CatalogoProductos.png" />
+    <None Remove="Resources\Images\circulo-negro.png" />
+    <None Remove="Resources\Images\control-de-calidad.png" />
+    <None Remove="Resources\Images\historial-de-pedidos.png" />
+    <None Remove="Resources\Images\inventario.png" />
+    <None Remove="Resources\Images\LogoWerocelBlanco.png" />
+    <None Remove="Resources\Images\LogoWeroCellAzulNegro.png" />
+    <None Remove="Resources\Images\Logo_WeroCell-ai-brush-removebg-hro7bsx.png" />
+    <None Remove="Resources\Images\Logo_WeroCell.jpg" />
+    <None Remove="Resources\Images\maximizar-ventana.png" />
+    <None Remove="Resources\Images\menos.png" />
+    <None Remove="Resources\Images\Menu.png" />
+    <None Remove="Resources\Images\proveedores.png" />
+    <None Remove="Resources\Images\salida.png" />
+    <None Remove="Resources\Images\simbolo-de-interfaz-de-lupa-de-busqueda.png" />
+    <None Remove="Resources\Images\sucursales.png" />
+    <None Remove="Resources\Images\telcel-removebg-preview.png" />
+    <None Remove="Resources\Images\TelcelFondoAzul-removebg-preview.png" />
+    <None Remove="Resources\Images\Telcel_logo_2022.svg.png" />
+    <None Remove="Resources\Images\usuario.png" />
+    <None Remove="Resources\Images\vendedor.png" />
+    <None Remove="Resources\Images\x.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Telcel.Business\Telcel.Business.csproj" />
+    <ProjectReference Include="..\Telcel.Common\Telcel.Common.csproj" />
+    <ProjectReference Include="..\Telcel.Domain\Telcel.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\Icons\Logo_WeroCell.ico" />
+    <Resource Include="Resources\Images\bandeja-de-salida.png" />
+    <Resource Include="Resources\Images\CatalogoProductos.png" />
+    <Resource Include="Resources\Images\circulo-negro.png" />
+    <Resource Include="Resources\Images\control-de-calidad.png" />
+    <Resource Include="Resources\Images\historial-de-pedidos.png" />
+    <Resource Include="Resources\Images\inventario.png" />
+    <Resource Include="Resources\Images\LogoWerocelBlanco.png" />
+    <Resource Include="Resources\Images\LogoWeroCellAzulNegro.png" />
+    <Resource Include="Resources\Images\Logo_WeroCell-ai-brush-removebg-hro7bsx.png" />
+    <Resource Include="Resources\Images\Logo_WeroCell.jpg" />
+    <Resource Include="Resources\Images\maximizar-ventana.png" />
+    <Resource Include="Resources\Images\menos.png" />
+    <Resource Include="Resources\Images\Menu.png" />
+    <Resource Include="Resources\Images\proveedores.png" />
+    <Resource Include="Resources\Images\salida.png" />
+    <Resource Include="Resources\Images\simbolo-de-interfaz-de-lupa-de-busqueda.png" />
+    <Resource Include="Resources\Images\sucursales.png" />
+    <Resource Include="Resources\Images\telcel-removebg-preview.png" />
+    <Resource Include="Resources\Images\TelcelFondoAzul-removebg-preview.png" />
+    <Resource Include="Resources\Images\Telcel_logo_2022.svg.png" />
+    <Resource Include="Resources\Images\usuario.png" />
+    <Resource Include="Resources\Images\vendedor.png" />
+    <Resource Include="Resources\Images\x.png" />
+  </ItemGroup>
+
+</Project>

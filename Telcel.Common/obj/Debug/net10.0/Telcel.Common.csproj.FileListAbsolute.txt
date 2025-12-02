@@ -1,0 +1,12 @@
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\bin\Debug\net10.0\Telcel.Common.deps.json
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\bin\Debug\net10.0\Telcel.Common.dll
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\bin\Debug\net10.0\Telcel.Common.pdb
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\Telcel.Common.csproj.AssemblyReference.cache
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\Telcel.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\Telcel.Common.AssemblyInfoInputs.cache
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\Telcel.Common.AssemblyInfo.cs
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\Telcel.Common.csproj.CoreCompileInputs.cache
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\Telcel.Common.dll
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\refint\Telcel.Common.dll
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\Telcel.Common.pdb
+C:\Users\joser\Desktop\Proyecto\Telcel\Telcel.Common\obj\Debug\net10.0\ref\Telcel.Common.dll
